@@ -2,6 +2,8 @@
 ## Core
 ![lynx class diagram - lynx core](https://user-images.githubusercontent.com/6964009/37921429-cb986d1c-30f7-11e8-9541-783d27e10e0f.png)
 
+[Enlarge Image](https://user-images.githubusercontent.com/6964009/37921429-cb986d1c-30f7-11e8-9541-783d27e10e0f.png)
+
 ## API
 ![lynx class diagram - lynx api](https://user-images.githubusercontent.com/6964009/37921454-e0a2ff24-30f7-11e8-8d60-5d8420a26f1f.png)
 
